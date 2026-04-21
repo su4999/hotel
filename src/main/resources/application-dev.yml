@@ -1,0 +1,44 @@
+server:
+  port: 8083
+ #配置数据源
+spring:
+  datasource:
+    #url: jdbc:postgresql://127.0.0.1:5432/mytest?currentSchema=public&tinyInt1isBit=false&useUnicode=true&characterEncoding=UTF-8&allowMultiQueries=true
+    url: jdbc:mysql://127.0.0.1:3306/hytrip_hotel_dubailink?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false
+    username: root
+    password: 123456
+#    url: jdbc:mysql://pc-j6cj2666g4lt198zbdba.rwlb.rds.aliyuncs.com:3306/hytrip_hotel_travco?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false
+#    username: xwh_zhong_0971095
+#    password: 2*N$7u8EG^5&JKU0bN-7fYs0S@9!6
+    driver-class-name: com.mysql.cj.jdbc.Driver
+#    max-active: 30 #最大连接数
+#    min-idle: 5 #最小连接数
+#    max-wait: 10000 #获取连接的最大等待时间
+#    time-between-eviction-runs-millis: 60000 #空闲连接的检查时间间隔
+#    min-evictable-idle-time-millis: 300000 #空闲连接最小空闲时间
+
+#  mvc:
+#    pathmatch:
+#      matching-strategy: ant_path_matcher
+
+dubailink:
+  #开启线程数：默认5个
+  taskNum: 30
+  #定时任务执行时间间隔(单位毫秒)
+  taskTime: 900000
+  app: xw_zhong@DUI1122,xw_zhong@DUI1123
+  secret: A43GQeaqM$@8pA@wgM8kCSF^RWse^#5G,A43GQeaqM$@8pA@wgM8kCSF^RWse^#6G
+  startSign: false
+  #查询价格计划地址
+  searchRequest: http://shopping-apiout.tripstickconnect.com/availability
+  #预订地址
+  bookingRequest: //http://api.booking.tripstickconnect.com/book
+  #查询订单地址
+  enquiryRequest: //http://api.booking.tripstickconnect.com/retrieveBooking
+  #取消订单地址
+  cancelRequest: //http://api.booking.tripstickconnect.com/cancelBooking
+
+  searchRequestMySelf:  http://127.0.0.1:8081/api/Dubailink/xiwanSupplier/supp/getPrices
+
+  #凭证
+  token: Y3NAb25lc2VydmljZWNlbnRlci5jb206IXNCNmgyQTdiOEtH

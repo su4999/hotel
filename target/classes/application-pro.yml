@@ -1,0 +1,69 @@
+server:
+  port: 9010
+  compression:
+    enabled: true
+    mime-types: application/json,application/xml,text/html,text/plain
+    min-response-size: 10240  # 10KB 以上的内容才压缩
+
+#配置数据源
+spring:
+  datasource:
+    #url: jdbc:postgresql://127.0.0.1:5432/mytest?currentSchema=public&tinyInt1isBit=false&useUnicode=true&characterEncoding=UTF-8&allowMultiQueries=true
+    url: jdbc:mysql://127.0.0.1:3306/hytrip_hotel_travco?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false
+#    url: jdbc:mysql://47.76.166.51:4686/hytrip_hotel_travco?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false
+#    url: jdbc:mysql://pc-j6cj2666g4lt198zbdba.rwlb.rds.aliyuncs.com:3306/hytrip_hotel_travco?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false
+#    username: xwh_zhong_0971095
+#    password: 2*N$7u8EG^5&JKU0bN-7fYs0S@9!6
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    type: com.alibaba.druid.pool.DruidDataSource
+
+    # Druid 配置项
+    druid:
+      # 初始化连接数
+      initial-size: 50
+      # 最小空闲连接数
+      min-idle: 50
+      # 最大活动连接数
+      max-active: 500
+      # 获取连接的最大等待时间（单位：毫秒）
+      max-wait: 8000
+      # 间隔多久检测一次空闲连接，单位：毫秒
+      time-between-eviction-runs-millis: 60000
+      # 连接池中连接的最小空闲时间（单位：毫秒）
+      min-evictable-idle-time-millis: 100000
+      # 用于测试连接是否有效的SQL
+      validation-query: SELECT 1
+      # 测试连接是否有效
+      test-while-idle: true
+      # 是否在借用连接时进行检测
+      test-on-borrow: false
+      # 是否在归还连接时进行检测
+      test-on-return: false
+#    max-active: 30 #最大连接数
+#    min-idle: 5 #最小连接数
+#    max-wait: 10000 #获取连接的最大等待时间
+#    time-between-eviction-runs-millis: 60000 #空闲连接的检查时间间隔
+#    min-evictable-idle-time-millis: 300000 #空闲连接最小空闲时间
+
+#  mvc:
+#    pathmatch:
+#      matching-strategy: ant_path_matcher
+
+dubailink:
+  app: xw_zhong@DUI1122,xw_zhong@DUI1123,xw_zhong@DUI1124,xw_zhong@DUI1125,xw_zhong@DUI1126
+  secret: A43GQeaqM$@8pA@wgM8kCSF^RWse^#5G,A43GQeaqM$@8pA@wgM8kCSF^RWse^#6G,A43GQeaqM$@8pA@wgM8kCSF^RWse^#7G,A43GQeaqM$@8pA@wgM8kCSF^RWse^#8G,A43GQeaqM$@8pA@wgM8kCSF^RWse^#9G
+  startSign: true
+  #查询价格计划地址
+  searchRequest: http://shopping-apiout.tripstickconnect.com/availability
+  #预订地址
+  bookingRequest: http://api.booking.tripstickconnect.com/book
+  #查询订单地址
+  enquiryRequest: http://api.booking.tripstickconnect.com/retrieveBooking
+  #取消订单地址
+  cancelRequest: http://api.booking.tripstickconnect.com/cancelBooking
+  #凭证
+  token: Y3NAb25lc2VydmljZWNlbnRlci5jb206IXNCNmgyQTdiOEtH
+
+

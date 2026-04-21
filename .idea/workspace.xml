@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e407110a-c9a9-4cde-8599-84fd9c9776c7" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/$PRODUCT_WORKSPACE_FILE$" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/MySpringbootApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Acctypeslive.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/BookingDubailink.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Description.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Hotel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/HotelNoData.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/HotelRoom.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/HotelToC.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Hotelamenities.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Hoteldescriptions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Hotelimages.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Hotelrateplanroommappings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Hotelrateplans.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Hotelroomslive.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/LogInfoHotel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Nationalityrestrictions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Resortfeeslive.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/Roomamenities.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/XCreateOrderRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/XSupplierCheckRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/bean/XSupplierPriceRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/config/LocalDateTimeBinder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/config/MybatisPlusConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/config/ScheduleConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/config/Swagger3Config.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/config/ThreadPoolConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/config/TomcatConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/config/WebConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/mapper/BookingDubailinkMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/mapper/HotelMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/mapper/HotelRoomMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/task/ScheduledTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/task/TaskSchedulerServer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/task/info/DubailinkRoomTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/util/CommonUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/util/GetRequestJson.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/util/GetRequestJsonArgumentResolver.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/util/HttpClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/util/HttpClientException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/util/LocalDateTimeDeserializer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/util/LoginUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hytrip/hotel/util/TimeUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application-pro.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/log4j.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/mapper/IMyMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/application-pro.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/MySpringbootApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Acctypeslive.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/BookingDubailink.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Description.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Hotel.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/HotelNoData.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/HotelRoom.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/HotelToC.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Hotelamenities.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Hoteldescriptions.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Hotelimages.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Hotelrateplanroommappings.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Hotelrateplans.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Hotelroomslive.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/LogInfoHotel.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Nationalityrestrictions.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Resortfeeslive.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/Roomamenities.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/XCreateOrderRequest.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/XSupplierCheckRequest.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/bean/XSupplierPriceRequest.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/config/LocalDateTimeBinder$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/config/LocalDateTimeBinder$CustomLocalDateTimeDeserializer.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/config/LocalDateTimeBinder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/config/MybatisPlusConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/config/ScheduleConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/config/Swagger3Config.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/config/ThreadPoolConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/config/TomcatConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/config/WebConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/mapper/BookingDubailinkMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/mapper/HotelMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/mapper/HotelRoomMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/task/ScheduledTask.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/task/TaskSchedulerServer.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/task/info/DubailinkRoomTask$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/task/info/DubailinkRoomTask.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/util/CommonUtil$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/util/CommonUtil.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/util/GetRequestJson.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/util/GetRequestJsonArgumentResolver.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/util/HttpClient$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/util/HttpClient.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/util/HttpClientException.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/util/LocalDateTimeDeserializer.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/util/LoginUtil.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/hytrip/hotel/util/TimeUtil.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/log4j.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/mapper/IMyMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/hytrip_dubailink_hotelAroom-0.0.1.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/hytrip_dubailink_hotelAroom-0.0.1.jar.original" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/maven-archiver/pom.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseView">
+    <option name="SHOW_INTERMEDIATE" value="true" />
+    <option name="GROUP_DATA_SOURCES" value="true" />
+    <option name="GROUP_SCHEMA" value="true" />
+    <option name="GROUP_CONTENTS" value="false" />
+    <option name="SORT_POSITIONED" value="false" />
+    <option name="SHOW_EMPTY_GROUPS" value="false" />
+    <option name="AUTO_SCROLL_FROM_SOURCE" value="false" />
+    <option name="HIDDEN_KINDS">
+      <set />
+    </option>
+    <expand />
+    <select />
+  </component>
+  <component name="ErrorTreeViewConfiguration">
+    <option name="hideWarnings" value="true" />
+    <option name="HIDE_WARNINGS" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Interface" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="jar://$PROJECT_DIR$/../../../../../soft/Maven/apache-maven-3.5.4/outData/com/heytrip/supplier-data-standard/1.0.4-RELEASES/supplier-data-standard-1.0.4-RELEASES-sources.jar!/com/heytrip/common/enums/XEnumBedType.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="jar://$PROJECT_DIR$/../../../../../soft/Maven/apache-maven-3.5.4/outData/com/heytrip/supplier-data-standard/1.0.6-RELEASES/supplier-data-standard-1.0.6-RELEASES-sources.jar!/com/heytrip/common/response/other/XCreateOrderResponse.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\su\soft\Maven\apache-maven-3.5.4" />
+        <option name="localRepository" value="D:\su\soft\Maven\apache-maven-3.5.4\outData" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="D:\su\soft\Maven\apache-maven-3.5.4\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="jdkForImporter" value="17" />
+        <option name="vmOptionsForImporter" value="-Dmaven.wagon.http.ssl.insecure=true -Dmaven.wagon.http.ssl.allowall=true " />
+        <option name="workspaceImportForciblyTurnedOn" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="2ZkXam16do1TCKY17LGL4MWpe7O" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.DubailinkServerImp.executor": "Debug",
+    "Application.LoginUtil.executor": "Debug",
+    "Application.TimeUtil.executor": "Debug",
+    "Application.TravcoController.executor": "Debug",
+    "Application.TravcoServerImp.executor": "Debug",
+    "Maven.hytrip_dubailink_hotelAroom [clean].executor": "Run",
+    "Maven.hytrip_dubailink_hotelAroom [package].executor": "Run",
+    "Maven.hytrip_hotel_supplier [clean].executor": "Run",
+    "Maven.hytrip_hotel_supplier [package].executor": "Run",
+    "Maven.hytrip_hotel_travco [clean].executor": "Run",
+    "Maven.hytrip_hotel_travco [package].executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "Spring Boot.MySpringbootApplication.executor": "Debug",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/su/workPlace/Idea/Idea/hotel/hytrip_dubailink_hotelAroom",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\su\workPlace\Idea\Idea\hotel\hytrip_dubailink_hotelAroom\src\main\java\com\hytrip\hotel" />
+      <recent name="D:\su\workPlace\Idea\Idea\hotel\hytrip_dubailink_supplier\src\main\java\com\hytrip\hotel\mapper" />
+      <recent name="D:\su\workPlace\Idea\Idea\hotel\hytrip_dubailink_supplier\src\main\java\com\hytrip\hotel\bean" />
+      <recent name="D:\su\workPlace\Idea\Idea\hotel\hytrip_hotel_supplier\src\main\java\com\hytrip\hotel\mapper" />
+      <recent name="D:\su\workPlace\Idea\Idea\hotel\hytrip_hotel_supplier\src\main\java\com\hytrip\hotel\bean" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.hytrip.hotel.config" />
+      <recent name="com.hytrip.hotel.task" />
+      <recent name="com.hytrip.hotel.task.info" />
+      <recent name="com.hytrip.hotel.bean" />
+      <recent name="com.hytrip.hotel.server.imp" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.MySpringbootApplication">
+    <configuration name="DubailinkController" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hytrip.hotel.controller.DubailinkController" />
+      <module name="hytrip_dubailink_hotelAroom" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hytrip.hotel.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DubailinkServerImp" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hytrip.hotel.server.imp.DubailinkServerImp" />
+      <module name="hytrip_dubailink_hotelAroom" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hytrip.hotel.server.imp.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LoginUtil" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hytrip.hotel.util.LoginUtil" />
+      <module name="hytrip_dubailink_hotelAroom" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hytrip.hotel.util.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TimeUtil" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hytrip.hotel.util.TimeUtil" />
+      <module name="hytrip_dubailink_hotelAroom" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hytrip.hotel.util.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MySpringbootApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="hytrip_dubailink_hotelAroom" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.hytrip.hotel.MySpringbootApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.LoginUtil" />
+        <item itemvalue="Application.DubailinkServerImp" />
+        <item itemvalue="Application.TimeUtil" />
+        <item itemvalue="Application.DubailinkController" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-39b83d9b5494-intellij.indexing.shared.core-IU-241.15989.150" />
+        <option value="bundled-js-predefined-1d06a55b98c1-91d5c284f522-JavaScript-IU-241.15989.150" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="SvnConfiguration">
+    <configuration>C:\Users\User\AppData\Roaming\Subversion</configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e407110a-c9a9-4cde-8599-84fd9c9776c7" name="Default Changelist" comment="" />
+      <created>1702967116232</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1702967116232</updated>
+      <workItem from="1702967118356" duration="5666000" />
+      <workItem from="1721127901665" duration="461000" />
+      <workItem from="1721128432082" duration="477000" />
+      <workItem from="1721129008202" duration="2917000" />
+      <workItem from="1721179822465" duration="906000" />
+      <workItem from="1721180870964" duration="13986000" />
+      <workItem from="1721212264426" duration="112263000" />
+      <workItem from="1721795764334" duration="123330000" />
+      <workItem from="1722391842726" duration="53794000" />
+      <workItem from="1722906502658" duration="25764000" />
+      <workItem from="1723425314794" duration="31788000" />
+      <workItem from="1723520747359" duration="115000" />
+      <workItem from="1723520874225" duration="78309000" />
+      <workItem from="1724028895271" duration="19132000" />
+      <workItem from="1724066591423" duration="4299000" />
+      <workItem from="1724146889118" duration="52649000" />
+      <workItem from="1724657842725" duration="618000" />
+      <workItem from="1724721129376" duration="5919000" />
+      <workItem from="1724831951358" duration="2835000" />
+      <workItem from="1724896505518" duration="16336000" />
+      <workItem from="1725239506378" duration="27550000" />
+      <workItem from="1726102842796" duration="596000" />
+      <workItem from="1726105409581" duration="11046000" />
+      <workItem from="1726730337442" duration="10194000" />
+      <workItem from="1727070400845" duration="19264000" />
+      <workItem from="1727343380397" duration="4531000" />
+      <workItem from="1728545417943" duration="991000" />
+      <workItem from="1728613392453" duration="22470000" />
+      <workItem from="1729248546031" duration="14000" />
+      <workItem from="1729489956939" duration="6099000" />
+      <workItem from="1729583045785" duration="15318000" />
+      <workItem from="1730079362027" duration="4582000" />
+      <workItem from="1730701564273" duration="1457000" />
+      <workItem from="1731317075217" duration="1010000" />
+      <workItem from="1731380794166" duration="3785000" />
+      <workItem from="1733119633685" duration="11291000" />
+      <workItem from="1733883884464" duration="1397000" />
+      <workItem from="1733992991454" duration="2583000" />
+      <workItem from="1734013454396" duration="11863000" />
+      <workItem from="1735020612817" duration="9135000" />
+      <workItem from="1735037709413" duration="10048000" />
+      <workItem from="1735291885478" duration="1749000" />
+      <workItem from="1735872707567" duration="149902000" />
+      <workItem from="1736926316868" duration="29441000" />
+      <workItem from="1737336367625" duration="81523000" />
+      <workItem from="1740972273239" duration="6546000" />
+      <workItem from="1741223649930" duration="667000" />
+      <workItem from="1741763238833" duration="683000" />
+      <workItem from="1741768639509" duration="12700000" />
+      <workItem from="1742278534533" duration="18468000" />
+      <workItem from="1742777365546" duration="5429000" />
+      <workItem from="1743061107018" duration="7769000" />
+      <workItem from="1743578253054" duration="32334000" />
+      <workItem from="1744246879742" duration="12068000" />
+      <workItem from="1744765381915" duration="37190000" />
+      <workItem from="1745974617067" duration="20764000" />
+      <workItem from="1747384405970" duration="8667000" />
+      <workItem from="1750380510820" duration="95000" />
+      <workItem from="1750666836121" duration="3535000" />
+      <workItem from="1751355691343" duration="9658000" />
+      <workItem from="1752109351147" duration="594000" />
+      <workItem from="1752832895105" duration="211000" />
+      <workItem from="1752833112682" duration="286613000" />
+      <workItem from="1755219958982" duration="9351000" />
+      <workItem from="1755510258570" duration="3059000" />
+      <workItem from="1755529479268" duration="4404000" />
+      <workItem from="1755569246163" duration="13470000" />
+      <workItem from="1755677182935" duration="18115000" />
+      <workItem from="1758101552113" duration="12544000" />
+      <workItem from="1758763023846" duration="11666000" />
+      <workItem from="1761703128858" duration="7679000" />
+      <workItem from="1762911300429" duration="12409000" />
+      <workItem from="1774863782733" duration="3837000" />
+      <workItem from="1775182207245" duration="7838000" />
+      <workItem from="1776069778691" duration="37225000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/hytrip/hotel/server/imp/DubailinkServerImp.java</url>
+          <line>1910</line>
+          <option name="timeStamp" value="186" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/hytrip/hotel/server/imp/DubailinkServerImp.java</url>
+          <line>1831</line>
+          <option name="timeStamp" value="206" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/hytrip/hotel/task/info/DubailinkRoomTask.java</url>
+          <line>726</line>
+          <option name="timeStamp" value="209" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+    <pin-to-top-manager>
+      <pinned-members>
+        <PinnedItemInfo parentTag="java.util.HashMap$Node" memberName="value" />
+      </pinned-members>
+    </pin-to-top-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/hytrip_hotel_supplier$LoginUtil.ic" NAME="LoginUtil Coverage Results" MODIFIED="1735874194833" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.hytrip.hotel.util.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/hytrip_hotel_travco$TravcoServerImp.ic" NAME="TravcoServerImp Coverage Results" MODIFIED="1724754428605" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.hytrip.hotel.server.imp.*</FILTER>
+    </SUITE>
+  </component>
+</project>
